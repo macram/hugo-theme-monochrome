@@ -13,15 +13,4 @@ document.addEventListener('DOMContentLoaded', function () {
         bgColor: bgColor,
     });
     zooming.listen('#content img');
-
-    const dark_mode_btn = document.getElementById("dark_mode_btn");
-    const light_mode_btn = document.getElementById("light_mode_btn");
-
-    dark_mode_btn.addEventListener('click', function () {
-        zooming.config({bgColor: '#333'});
-    });
-
-    light_mode_btn.addEventListener('click', function () {
-        zooming.config({bgColor: '#fff'});
-    });
 });
