@@ -273,14 +273,14 @@ You can override the default styles by creating a new `/static/user.css` file.
 
 ## Default Color Scheme
 
-You can set the default color scheme for your website
+You can force a color scheme for your website. Leave it unset to follow the visitor's system preference.
 
 ```toml
 [params]
-color_scheme = "dark" # "light" or "dark"
+color_scheme = "dark" # "light", "dark", or unset to follow the system preference
 ```
 
-> default: "light"
+> default: unset (follows the system preference)
 
 ## Custom head
 

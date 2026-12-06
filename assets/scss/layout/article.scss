@@ -205,13 +205,11 @@ article {
   }
 }
 
-html[data-theme='dark'] {
-  .twitter-tweet {
-    color: var(--color-text);
+.twitter-tweet {
+  color: var(--color-text);
 
-    a {
-      color: var(--color-link);
-    }
-  } 
+  a {
+    color: var(--color-link);
+  }
 }
 
