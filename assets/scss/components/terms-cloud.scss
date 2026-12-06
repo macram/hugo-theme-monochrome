@@ -1,3 +1,10 @@
+@use '../color' as *;
+@use '../vars' as *;
+@use '../mixins/text' as *;
+@use '../mixins/margin' as *;
+@use '../mixins/padding' as *;
+@use '../mixins/items' as *;
+
 .terms-cloud {
   align-items: end;
   display: flex;

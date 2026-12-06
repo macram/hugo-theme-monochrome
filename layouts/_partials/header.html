@@ -50,21 +50,21 @@
                             <div class="pure-menu-link">{{ .Site.Language.LanguageName }}</div>
                             <ul class="pure-menu-children">
                                 {{ $pageTranslations := .Translations }}
-                                {{ $curPageLangCode := .Language.LanguageCode }}
+                                {{ $curPageLangCode := .Language.Locale }}
                                 {{ $curPageRelLink := .RelPermalink }}
                                 {{ $showAllLanguage := (.Store.Get "params").navbar_show_all_languages }}
 
                                 {{ range .Site.Home.AllTranslations }}
                                     {{ $translationLink := .RelPermalink }}
                                     {{ $hasTranslation := false }}
-                                    {{ $curEntryLangCode := .Language.LanguageCode }}
+                                    {{ $curEntryLangCode := .Language.Locale }}
 
                                     {{ if eq $curEntryLangCode $curPageLangCode }}
                                         {{ $translationLink = $curPageRelLink }}
                                         {{ $hasTranslation = true }}
                                     {{ else }}
                                         {{ range $pageTranslations }}
-                                            {{ if eq .Language.LanguageCode $curEntryLangCode }}
+                                            {{ if eq .Language.Locale $curEntryLangCode }}
                                                 {{ $translationLink = .RelPermalink }}
                                                 {{ $hasTranslation = true }}
                                                 {{ break }}

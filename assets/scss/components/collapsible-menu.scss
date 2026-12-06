@@ -1,3 +1,11 @@
+@use "sass:math";
+@use '../color' as *;
+@use '../vars' as *;
+@use '../mixins/text' as *;
+@use '../mixins/margin' as *;
+@use '../mixins/padding' as *;
+@use '../mixins/items' as *;
+
 #TableOfContents {
   line-height: 1.5rem;
 
@@ -37,7 +45,7 @@ article#collapsible_menu_changelogs {
 }
 
 @function get_collapsible_menu_left_vw($main_width) {
-  @return (100vw - $main_width) / 2 + $main_width + 2vw;
+  @return math.div(100vw - $main_width, 2) + $main_width + 2vw;
 }
 
 @function get_collapsible_menu_width_vw($main_width) {
