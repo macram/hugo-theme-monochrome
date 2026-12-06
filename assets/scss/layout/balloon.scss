@@ -1,3 +1,10 @@
+@use '../color' as *;
+@use '../vars' as *;
+@use '../mixins/text' as *;
+@use '../mixins/margin' as *;
+@use '../mixins/padding' as *;
+@use '../mixins/items' as *;
+
 %balloon-item-base {
   display: flex;
   flex-direction: column;
@@ -143,18 +150,23 @@
   }
 }
 
-html[data-theme="dark"] {
-  .balloon-head-item {
-    .balloon-head-item-img-light {
-      display: none;
+@media(prefers-color-scheme: dark) {
+    html {
+      .balloon-head-item {
+        .balloon-head-item-img-light {
+          display: none;
+        }
+      }
     }
-  }
 }
 
-html[data-theme="light"] {
-  .balloon-head-item {
-    .balloon-head-item-img-dark {
-      display: none;
+
+@media(prefers-color-scheme: light) {
+    html {
+      .balloon-head-item {
+        .balloon-head-item-img-dark {
+          display: none;
+        }
+      }
     }
-  }
 }
