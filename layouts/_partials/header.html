@@ -47,7 +47,7 @@
                 <div id="translation_menu" class="header-menu pure-menu" onclick="void(0)">
                     <ul class="pure-menu-list">
                         <li class="header-menu-item header-menu-dropdown pure-menu-item pure-menu-has-children pure-menu-allow-hover">
-                            <div class="pure-menu-link">{{ .Site.Language.LanguageName }}</div>
+                            <div class="pure-menu-link">{{ .Site.Language.Label }}</div>
                             <ul class="pure-menu-children">
                                 {{ $pageTranslations := .Translations }}
                                 {{ $curPageLangCode := .Language.Locale }}
@@ -74,7 +74,7 @@
 
                                     {{ if or $showAllLanguage $hasTranslation }}
                                         <li class="pure-menu-item">
-                                            <a href="{{ $translationLink }}" class="pure-menu-link">{{ .Language.LanguageName }}</a>
+                                            <a href="{{ $translationLink }}" class="pure-menu-link">{{ .Language.Label }}</a>
                                         </li>
                                     {{ end }}
                                 {{ end }}
