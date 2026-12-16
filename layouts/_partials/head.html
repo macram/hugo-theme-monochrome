@@ -24,7 +24,7 @@
     <meta name="keywords" content="{{ delimit . "," }}" />
     {{ end }}
 
-    {{ with (.Store.Get "params").author_name }}
+    {{ with .Site.Params.author.name }}
     <meta name="author" content="{{ . }}" />
     {{ end }}
 
@@ -35,6 +35,10 @@
     {{ if (.Store.Get "params").enable_twitter_cards }}
         {{ partial "twitter_cards.html" . }}
     {{ end }}
+
+    {{ with .Site.Params.author.mastodon_user_for_attribution }}
+        <meta name="fediverse:creator" content="@manum@masto.es">
+        {{ end }}
 
     {{- partial "resources/css.html" . -}}
 
